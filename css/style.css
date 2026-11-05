@@ -169,3 +169,59 @@ button:focus {
   outline: 1px solid var(--color-accent);
   color: var(--color-accent);
 }
+
+/* About */
+.stacks {
+  display: flex;
+  justify-content: space-between;
+  gap: 1em;
+  margin: 2em 0;
+}
+
+.stack {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+  padding: 2em;
+  border-radius: 0.5em;
+  background-color: var(--color-primary-variant);
+  color: var(--color-text);
+  box-shadow:
+    rgba(0, 0, 0, 0.4) 0px 2px 4px,
+    rgba(0, 0, 0, 0.3) 0px 7px 13px -3px,
+    rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+  cursor: default;
+}
+
+.stack:hover .stack__icon {
+  transform: rotate(-15deg) scale(1.1);
+}
+
+.stack__icon {
+  font-size: 3rem;
+  color: var(--color-accent);
+  transition: all 300ms ease;
+}
+
+.stack__title {
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.jobs {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.job {
+  display: flex;
+  gap: 0.5em;
+  text-align: start;
+}
+
+.job__period {
+  font-size: 0.9rem;
+}
