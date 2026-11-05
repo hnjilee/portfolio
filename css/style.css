@@ -52,3 +52,49 @@ button {
 button:focus {
   outline: 1px solid var(--color-accent);
 }
+
+/* Header */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 1em;
+  background-color: var(--color-primary);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.logo__image {
+  --size-image: 1.5rem;
+  width: var(--size-image);
+  height: var(--size-image);
+}
+
+.menu {
+  display: flex;
+  gap: 0.25em;
+}
+
+.menu__item {
+  padding: 0.5em 0.75em;
+  border: 1px solid transparent;
+}
+
+.menu__item:hover {
+  border-bottom-color: var(--color-accent);
+}
+
+.menu__item--active {
+  border-color: var(--color-accent);
+  border-radius: 0.25em;
+}
