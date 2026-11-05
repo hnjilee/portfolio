@@ -92,6 +92,7 @@ button:focus {
   width: 100%;
   padding: 1em;
   background-color: var(--color-primary);
+  z-index: 1;
 }
 
 .logo {
@@ -306,6 +307,7 @@ button:focus {
 .categories {
   display: flex;
   justify-content: center;
+  flex-wrap: wrap;
   gap: 1em;
   margin: 2.5em 0;
 }
@@ -477,9 +479,10 @@ button:focus {
 
 /* Floating button */
 .floating-button {
+  --space: 3rem;
   position: fixed;
-  right: 3rem;
-  bottom: 3rem;
+  right: var(--space);
+  bottom: var(--space);
   padding: 0.1em;
   border-radius: 50%;
   background-color: var(--color-accent);
@@ -488,4 +491,114 @@ button:focus {
     rgba(0, 0, 0, 0.4) 0px 2px 4px,
     rgba(0, 0, 0, 0.3) 0px 7px 13px -3px,
     rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+/* Responsive */
+@media screen and (max-width: 48rem) {
+  /* Common */
+  .section {
+    padding: 3em 2em;
+  }
+
+  .title {
+    font-size: 2rem;
+  }
+
+  .sub-title {
+    font-size: 1.25rem;
+  }
+
+  .description {
+    font-size: 1rem;
+  }
+
+  /* Header */
+  .header {
+    flex-direction: column;
+    align-items: start;
+    width: 100%;
+  }
+
+  .nav {
+    width: 100%;
+  }
+
+  .menu {
+    flex-direction: column;
+    width: 100%;
+    margin: 0.5em 0;
+    text-align: center;
+  }
+
+  .menu__item {
+    width: 100%;
+  }
+
+  .menu__item > a {
+    display: inline-block;
+    width: 100%;
+  }
+
+  /* Home */
+  #home {
+    padding: 4rem;
+    padding-top: 6rem;
+  }
+
+  .profile {
+    --size-profile: 10rem;
+  }
+
+  .home__title {
+    font-size: 2.2rem;
+  }
+
+  .home__sub-title {
+    font-size: 1.1rem;
+  }
+
+  /* About */
+  .stacks {
+    flex-direction: column;
+    gap: 0.5em;
+    max-width: 30rem;
+    margin: 1.5em auto;
+  }
+
+  .jobs {
+    align-items: center;
+  }
+
+  /* Skills */
+  .skills__grid-container {
+    grid-template-areas:
+      'a'
+      'b'
+      'c';
+  }
+
+  /* Work */
+  .categories {
+    gap: 0.5em;
+    margin: 1.5em 0;
+  }
+
+  /* Testimonials */
+  .testimonials {
+    margin: 1.5em auto;
+  }
+
+  .testimonial {
+    flex-direction: column;
+    gap: 0.5em;
+  }
+
+  .testimonial:nth-child(even) {
+    flex-direction: column;
+  }
+
+  /* Floating button */
+  .floating-button {
+    --space: 1.5rem;
+  }
 }
