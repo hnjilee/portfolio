@@ -91,8 +91,13 @@ button:focus {
   align-items: center;
   width: 100%;
   padding: 1em;
-  background-color: var(--color-primary);
+  background-color: transparent;
   z-index: 1;
+}
+
+.header--color-primary {
+  background-color: var(--color-primary);
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
 }
 
 .logo {
