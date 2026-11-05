@@ -398,3 +398,49 @@ button:focus {
   background-color: var(--color-accent-variant);
   margin: 0.5em 0;
 }
+
+/* Testimonials */
+.testimonials {
+  max-width: 50rem;
+  margin: 2em auto;
+}
+
+.testimonial {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-bottom: 1em;
+}
+
+.testimonial:nth-child(even) {
+  flex-direction: row-reverse;
+}
+
+.testimonial__image {
+  --size-image: 8rem;
+  width: var(--size-image);
+  height: var(--size-image);
+  border-radius: 50%;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.testimonial__text {
+  padding: 1em;
+  border-radius: 0.25em;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  font-size: 0.9rem;
+}
+
+.testimonial__paragraph {
+  margin-bottom: 0.5em;
+}
+
+.testimonial__link {
+  color: var(--color-primary-variant);
+}
+
+.testimonial__name {
+  font-weight: bold;
+  color: var(--color-accent);
+  filter: brightness(80%);
+}
