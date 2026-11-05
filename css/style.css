@@ -56,10 +56,13 @@ button:focus {
 
 /* Common */
 .section {
-  max-width: 75rem;
   padding: 4rem;
-  margin: auto;
   text-align: center;
+}
+
+.section__container {
+  max-width: 75rem;
+  margin: auto;
 }
 
 .title {
@@ -224,4 +227,71 @@ button:focus {
 
 .job__period {
   font-size: 0.9rem;
+}
+
+/* Skills */
+#skills {
+  background-color: var(--color-primary-variant);
+  color: var(--color-text);
+}
+
+.skills__grid-container {
+  display: grid;
+  grid-template-areas:
+    'a a b'
+    'a a c';
+  width: 90%;
+  margin: 1.5em auto;
+  border-radius: 0.5em;
+  overflow: hidden;
+  box-shadow:
+    rgba(0, 0, 0, 0.4) 0px 2px 4px,
+    rgba(0, 0, 0, 0.3) 0px 7px 13px -3px,
+    rgba(0, 0, 0, 0.2) 0px -3px 0px inset;
+}
+
+.skills__grid-area {
+  padding: 1em 2em;
+}
+
+.coding-skills {
+  grid-area: a;
+  background-color: var(--color-primary);
+}
+
+.tools {
+  grid-area: b;
+}
+
+.etc {
+  grid-area: c;
+  background-color: var(--color-primary);
+  filter: brightness(150%);
+}
+
+.skills__title {
+  margin: 0.5em 0;
+  color: var(--color-accent);
+}
+
+.coding-skill {
+  margin: 1em 0;
+}
+
+.coding-skill__text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  margin-bottom: 0.5em;
+}
+
+.coding-skill__bar {
+  width: 100%;
+  height: 3px;
+  background-color: var(--color-primary-variant);
+}
+
+.coding-skill__progress {
+  height: 100%;
+  background-color: var(--color-accent);
 }
