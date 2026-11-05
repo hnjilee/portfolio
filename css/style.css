@@ -23,6 +23,7 @@
 
 body {
   font-family: 'Open Sans', sans-serif;
+  margin: 0;
 }
 
 h1,
@@ -97,4 +98,51 @@ button:focus {
 .menu__item--active {
   border-color: var(--color-accent);
   border-radius: 0.25em;
+}
+
+/* Home */
+#home {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+  text-align: center;
+  padding: 6em;
+  background-color: var(--color-primary);
+  color: var(--color-text);
+}
+
+.profile {
+  --size-profile: 12rem;
+  width: var(--size-profile);
+  height: var(--size-profile);
+  border: 2px solid var(--color-accent);
+  border-radius: 50%;
+}
+
+.home__title {
+  font-size: 2.5rem;
+}
+
+.home__title--strong {
+  color: var(--color-accent);
+}
+
+.home__sub-title {
+  font-size: 1.25rem;
+  font-weight: normal;
+}
+
+.contact-me {
+  padding: 0.5em 1em;
+  background-color: var(--color-accent);
+  border-radius: 0.25em;
+  font-weight: bold;
+  color: var(--color-primary);
+}
+
+.contact-me:hover {
+  background-color: transparent;
+  outline: 1px solid var(--color-accent);
+  color: var(--color-accent);
 }
