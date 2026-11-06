@@ -135,13 +135,16 @@ button:focus {
 
 /* Home */
 #home {
+  background-color: var(--color-primary);
+}
+
+.home-container {
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: 1em;
   text-align: center;
   padding: 6em;
-  background-color: var(--color-primary);
   color: var(--color-text);
 }
 
