@@ -13,3 +13,12 @@ const homeHeight = home.offsetHeight;
 document.addEventListener('scroll', () => {
   home.style.opacity = `${1 - window.scrollY / homeHeight}`;
 });
+
+const floatingButton = document.querySelector('.floating-button');
+document.addEventListener('scroll', () => {
+  if (window.scrollY > homeHeight / 3) {
+    floatingButton.classList.remove('floating-button--hidden');
+  } else {
+    floatingButton.classList.add('floating-button--hidden');
+  }
+});
