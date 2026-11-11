@@ -133,6 +133,19 @@ button:focus {
   border-radius: 0.25em;
 }
 
+.toggle-button {
+  display: none;
+  position: absolute;
+  top: 0.75em;
+  right: 0.25em;
+  font-size: 1.25rem;
+  color: var(--color-text);
+}
+
+.toggle-button:hover {
+  color: var(--color-accent);
+}
+
 /* Home */
 #home {
   background-color: var(--color-primary);
@@ -531,6 +544,8 @@ button:focus {
     flex-direction: column;
     align-items: start;
     width: 100%;
+    background-color: var(--color-primary);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
   }
 
   .nav {
@@ -538,10 +553,15 @@ button:focus {
   }
 
   .menu {
+    display: none;
     flex-direction: column;
     width: 100%;
     margin: 0.5em 0;
     text-align: center;
+  }
+
+  .menu--shown {
+    display: block;
   }
 
   .menu__item {
@@ -551,6 +571,10 @@ button:focus {
   .menu__item > a {
     display: inline-block;
     width: 100%;
+  }
+
+  .toggle-button {
+    display: block;
   }
 
   /* Home */

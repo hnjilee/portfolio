@@ -22,3 +22,14 @@ document.addEventListener('scroll', () => {
     floatingButton.classList.add('floating-button--hidden');
   }
 });
+
+const toggleButton = document.querySelector('.toggle-button');
+const menu = document.querySelector('.menu');
+toggleButton.addEventListener('click', () => {
+  menu.classList.toggle('menu--shown');
+});
+menu.addEventListener('click', e => {
+  if (e.target.tagName === 'A' || e.target.tagName === 'LI') {
+    menu.classList.remove('menu--shown');
+  }
+});
