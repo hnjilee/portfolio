@@ -374,11 +374,21 @@ button:focus {
   flex-wrap: wrap;
   justify-content: center;
   gap: 0.5em;
+  transition: all 250ms ease;
+}
+
+.projects--animation-out {
+  opacity: 0;
+  transform: scale(0.98) translateY(10px);
 }
 
 .project {
   position: relative;
   width: 18rem;
+}
+
+.project--hidden {
+  display: none;
 }
 
 .project__image {
