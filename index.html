@@ -33,6 +33,7 @@
     <!-- JavaScript -->
     <script type="module" src="src/main.js" defer></script>
     <script type="module" src="src/projects.js" defer></script>
+    <script type="module" src="src/active-menu.js" defer></script>
   </head>
   <body>
     <!-- Header -->
@@ -43,14 +44,18 @@
       </a>
       <nav class="nav">
         <ul class="menu">
-          <li class="menu__item menu__item--active">
-            <a href="#home">Home</a>
+          <li>
+            <a href="#home" class="menu__item menu__item--active">Home</a>
           </li>
-          <li class="menu__item"><a href="#about">About</a></li>
-          <li class="menu__item"><a href="#skills">Skills</a></li>
-          <li class="menu__item"><a href="#work">Work</a></li>
-          <li class="menu__item"><a href="#testimonials">Testimonials</a></li>
-          <li class="menu__item"><a href="#contact">Contact</a></li>
+          <li><a href="#about" class="menu__item">About</a></li>
+          <li><a href="#skills" class="menu__item">Skills</a></li>
+          <li><a href="#work" class="menu__item">Work</a></li>
+          <li>
+            <a href="#testimonials" class="menu__item">Testimonials</a>
+          </li>
+          <li>
+            <a href="#contact" class="menu__item">Contact</a>
+          </li>
         </ul>
       </nav>
       <button class="toggle-button" aria-label="navigation menu toggle">
